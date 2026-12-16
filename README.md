@@ -12,7 +12,9 @@ I build **physics-grounded, uncertainty-quantified simulation and decision syste
 ---
 
 ### Featured Flagship Project — Real-Time Hydrogen Pipeline Digital Twin & Adaptive POMDP
-**[h2-digital-twin-pomdp](https://github.com/kingsleynwoke/h2-digital-twin-pomdp)** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kingsleynwoke/h2-digital-twin-pomdp/blob/main/notebooks/colab_runner.ipynb)
+**[h2-digital-twin-pomdp](https://github.com/kingsleynwoke/h2-digital-twin-pomdp)** [![Live Demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://h2-digital-twin-pomdp-bcyryqk2w3ybqgnxvacehx.streamlit.app/) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kingsleynwoke/h2-digital-twin-pomdp/blob/main/notebooks/colab_runner.ipynb)
+
+> **Try the Live Interactive Digital Twin Dashboard:** https://h2-digital-twin-pomdp-bcyryqk2w3ybqgnxvacehx.streamlit.app/
 
 - **Physics-Informed Residual GP Surrogate (65 NIST API 5L X52/X70 lab records):** Cuts blind X52→X70 transfer RMSE by **74%** vs. black-box GP (`0.163` vs. `0.631`) and $1\to 0.1\text{ Hz}$ frequency-shift error by **$3.5\times$** vs. log-linear GP—evaluating in **$5.9\,\mu\text{s}$/query** ($>10^7\times$ faster than 2D FEM).
 - **Correlation-Aware Bayesian SMC Digital Twin:** 2,048-particle filter with active PI-GP epistemic propagation and exact Liu–West shrinkage modeling persistently hard-to-detect flaws—attaining **89.1%** empirical 90% CI coverage across 200 hidden flaws (vs. 79.6% for naive independent filters).
